@@ -19,7 +19,7 @@ motor ArmLeft = motor (PORT12, ratio36_1, true);
 motor ArmRight = motor (PORT2, ratio36_1, false);
 motor_group Arm = motor_group(ArmLeft, ArmRight);
 
-motor claw = motor (PORT11, ratio18_1,true);
+motor claw = motor (PORT1, ratio18_1,true);
 
 motor toggleLeft = motor (PORT13, ratio18_1,false);
 motor toggleRight = motor (PORT3, ratio18_1,true);
